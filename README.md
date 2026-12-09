@@ -36,7 +36,7 @@ const venu = {
   pronouns: "He/Him",
   location: "Bengaluru, India 🇮🇳",
   education: "B.Tech CSE @ Sapthagiri NPS University (Class of 2028)",
-  currentFocus: "HBase CRM 🔭",
+  currentFocus: "HBase CRM ",
   learning: ["React", "PostgreSQL", "Database Design"],
   interests: ["Web Development", "User-Friendly Interfaces", "Databases", "Problem Solving"],
   motto: "Always learning. Always building. Always improving.",
