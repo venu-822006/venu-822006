@@ -69,7 +69,7 @@ const venu = {
 <tr>
 <td valign="top" width="50%">
 
-#### 🎨 Frontend
+####  Frontend
 <div align="center">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
@@ -79,13 +79,13 @@ const venu = {
 </td>
 <td valign="top" width="50%">
 
-#### 🗄️ Database
+####  Database
 <div align="center">
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
 </div>
 
-#### 🐧 Operating System
+####  Operating System
 <div align="center">
 <img src="https://img.shields.io/badge/Red_Hat_Enterprise_Linux-EE0000?style=for-the-badge&logo=redhat&logoColor=white" />
 </div>
@@ -100,7 +100,7 @@ const venu = {
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <!-- Projects & Currently Improving -->
-<h2 align="center">🚀 Projects & 🎯 Currently Improving</h2>
+<h2 align="center"> Projects &  Currently Improving</h2>
 
 <div align="center">
 
@@ -108,7 +108,7 @@ const venu = {
 <tr>
 <td valign="top" width="50%">
 
-<h3 align="center">📇 <a href="https://github.com/venu-822006/Hbase">HBase CRM</a></h3>
+<h3 align="center"> <a href="https://github.com/venu-822006/Hbase">HBase CRM</a></h3>
 
 <p>A customer relationship management project focused on organizing and managing customer and order information.</p>
 
@@ -121,14 +121,14 @@ const venu = {
 </td>
 <td valign="top" width="50%">
 
-<h3 align="center">🎯 Currently Improving</h3>
+<h3 align="center"> Currently Improving</h3>
 
 <ul>
-  <li>⚛️ HTML, CSS, and React</li>
-  <li>🐘 PostgreSQL and SQL</li>
-  <li>🌐 Web application development</li>
-  <li>🧱 Database design</li>
-  <li>🧩 Problem-solving</li>
+  <li> HTML, CSS, and React</li>
+  <li> PostgreSQL and SQL</li>
+  <li> Web application development</li>
+  <li> Database design</li>
+  <li> Problem-solving</li>
 </ul>
 
 </td>
@@ -141,7 +141,7 @@ const venu = {
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <!-- GitHub Stats Section -->
-<h2 align="center">📊 GitHub Statistics</h2>
+<h2 align="center">GitHub Statistics</h2>
 
 <div align="center">
   <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=venu-822006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7F7&icon_color=00F7F7&text_color=FFFFFF&count_private=true&include_all_commits=true" alt="GitHub Stats" />
