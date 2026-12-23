@@ -1,8 +1,8 @@
 # Venu Gopal Reddy
 
-**Computer science student (class of 2028) interested in web development and databases**
+**Computer science student (class of 2028) focused on backend development with Java and Python**
 
-I’m studying B.Tech CSE at Sapthagiri NPS University, Bengaluru. I enjoy building web applications and learning how to organise the data behind them.
+I’m studying B.Tech CSE at Sapthagiri NPS University, Bengaluru. I work with Java, Python, Spring Boot and SQL, and I enjoy building the backend of web applications: the application logic, APIs and databases.
 
 ## Featured project
 
@@ -44,15 +44,14 @@ A customer relationship management platform built on about a million retail tran
 
 | Area | Tools |
 | --- | --- |
-| Languages | Java, Python, JavaScript, TypeScript |
-| Frontend | HTML, CSS, React, Next.js |
-| Backend | Spring Boot, Flask, Express |
-| Database | PostgreSQL, MySQL, MongoDB, HBase, SQL |
-| Tools and systems | Docker, Red Hat Enterprise Linux |
+| Languages | Java, Python, SQL |
+| Backend | Spring Boot |
+| Database | PostgreSQL, SQL |
+| Also used | HTML, CSS, React, Red Hat Enterprise Linux |
 
 ## Currently learning
 
-Database design and problem solving.
+Backend development, database design and problem solving.
 
 ## Contact
 
